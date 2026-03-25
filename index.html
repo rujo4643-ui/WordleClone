@@ -1,0 +1,44 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="UTF-8" />
+        <link rel="icon" href="src/logo.png" type="img/png" />
+        <link rel="stylesheet" href="css/main.css" />
+        <script defer src="js/api.js"></script>
+        <script defer src="js/wordboard.js"></script>
+        <script defer src="js/keyboard.js"></script>
+        <script defer src="js/main.js"></script>
+        <script
+            src="https://kit.fontawesome.com/ff46207e1c.js"
+            crossorigin="anonymous"
+        ></script>
+
+        <title>Wordle</title>
+    </head>
+    <body>
+        <header>
+            <i id="streaking" class="fas fa-fire">0</i>
+            <div><input id="letters" type="number" value="5" /> letters</div>
+        </header>
+
+        <div id="endgame">
+            <h1>You Lost!</h1>
+            <p>The answer was:</p>
+            <h3 id="answer"></3>
+            <h2>press <span>Enter</span> to play again</h2>
+        </div>
+
+        <div id="loading"></div>
+        <div id="wordboard">
+            <div class="card-container">
+                <div class="card">
+                    <div id="front"></div>
+                    <div id="back"></div>
+                </div>
+            </div>
+        </div>
+        <div id="keyboard"></div>
+
+        <p>@trungdeeptry</p>
+    </body>
+</html>

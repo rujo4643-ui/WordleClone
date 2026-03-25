@@ -1,0 +1,11 @@
+#loading {
+    width: 150px;
+    height: 150px;
+    position: fixed;
+
+    background-image: url("../src/loading.gif");
+    background-size: 150px 150px;
+    background-position: center;
+
+    filter: drop-shadow(1px 1px 5px rgba(0, 0, 0, 0.5));
+}
