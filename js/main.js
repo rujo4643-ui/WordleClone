@@ -10,15 +10,14 @@ letters.addEventListener("blur", (e) => {
     newGame();
 });
 
-async function newGame() {
+function newGame() {
     keyboard.style.visibility = "hidden";
     wordboard.style.visibility = "hidden";
     endgame.style.visibility = "hidden";
     loading.style.visibility = "visible";
 
     length = document.querySelector("#letters").value;
-    answer = await randomWord(length);
-    answer = answer[0];
+    answer = randomWord(length);
 
     wordboard.innerHTML = "";
     wordboard.style.gridTemplateColumns = `repeat(${length}, 70px)`;

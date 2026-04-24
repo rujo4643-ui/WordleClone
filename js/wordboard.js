@@ -8,7 +8,7 @@ let row = 1;
 let typing = "";
 
 var last_clicked = 0;
-async function keydown(keyPressed) {
+function keydown(keyPressed) {
     if (keyPressed == "enter") {
         if (Date.now() - last_clicked < 400) return;
         last_clicked = Date.now();
@@ -52,7 +52,7 @@ async function keydown(keyPressed) {
 
         typing = typing.substring(0, --col);
     } else if (keyPressed == "enter" && col >= length) {
-        if (!((await validWord(typing)) === true)) {
+        if (!((validWord(typing)) === true)) {
             for (let iChecking = 0; iChecking < length; iChecking++) {
                 const card = document.getElementById(`${row}${iChecking + 1}`);
                 card.classList.add("invalid");
